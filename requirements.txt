@@ -1,0 +1,7 @@
+pytest
+pytest-playwright
+allure-pytest
+playwright
+pytest-html
+pytest-xdist
+openpyxl
